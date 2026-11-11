@@ -12,7 +12,8 @@
     "lint": "web-ext lint --source-dir extension",
     "build": "web-ext build --source-dir extension --overwrite-dest",
     "test": "python3 tests/e2e.py",
-    "screenshots": "node scripts/screenshots.mjs"
+    "screenshots": "node scripts/screenshots.mjs",
+    "clean": "rm -rf web-ext-artifacts node_modules .venv && find . -name __pycache__ -type d -prune -exec rm -rf {} +"
   },
   "devDependencies": {
     "web-ext": "^8.0.0",
